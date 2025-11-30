@@ -7,7 +7,7 @@ It fetches **real-time exchange rates** and converts amounts between different c
 ---
 
 ## ✨ Features
-- Convert between multiple currencies (USD, INR, EUR, GBP, JPY, CAD, etc.)
+- Convert between multiple currencies (USD, INR, EUR, GBP, JPY, CAD, etc.).
 - Real-time exchange rates
 - User-friendly Tkinter interface
 - Input validation and error handling
@@ -19,4 +19,5 @@ It fetches **real-time exchange rates** and converts amounts between different c
 - Tkinter (for GUI)  
 - Requests (for API calls)  
 '''
+
 
